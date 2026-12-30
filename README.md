@@ -8,6 +8,9 @@ Um aplicativo Android que compacta imagens de disco de vários consoles direto n
 - PBP: PS1, para emuladores
 - WBFS: Wii
 
+## Capturas de tela
+<img src="docs/prints/1.png" width="240"> <img src="docs/prints/2.png" width="240"> <img src="docs/prints/3.png" width="240">
+
 ## Recursos
 - Comprime, extrai e verifica
 - Modo multidisco, com lista .m3u ou PBP único
@@ -16,8 +19,25 @@ Um aplicativo Android que compacta imagens de disco de vários consoles direto n
 - Segundo plano e cancelamento
 - Temas, Material You e 8 idiomas
 
-## Capturas de tela
-<img src="docs/prints/1.png" width="240"> <img src="docs/prints/2.png" width="240"> <img src="docs/prints/3.png" width="240">
+## Como usar
+
+### Comprimir
+1. Toque em **Comprimir** e em **Arquivos** ou **Pasta inteira**.
+2. Escolha CHD, CSO, ZSO, PBP ou WBFS e o nível, se disponível.
+3. Selecione os arquivos. Em CUE ou GDI, inclua **todas as faixas**.
+4. Toque em **Iniciar**. Em Arquivos, escolha a pasta de saída.
+
+### Extrair
+1. Toque em **Extrair**.
+2. Selecione CHD, CSO, ZSO, PBP, WBFS ou uma pasta.
+3. Toque em **Iniciar**.
+
+CHD de CD vira CUE/BIN ou GDI; CHD de DVD, CSO, ZSO e WBFS viram ISO; PBP vira CUE/BIN.
+
+### Verificar
+1. Toque em **Verificar**.
+2. Selecione CHD, CSO, ZSO ou uma pasta.
+3. Toque em **Iniciar**. O app confere se o arquivo pode ser lido, sem alterá-lo.
 
 ### Jogos multidisco
 1. Nomeie os discos assim: `Jogo (Disc 1)`, `Jogo (Disc 2)`.
