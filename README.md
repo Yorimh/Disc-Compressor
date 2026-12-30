@@ -1,36 +1,18 @@
 # Disc Compressor
 
-Um aplicativo para Android que comprime imagens de disco de vários consoles direto no celular.
+App Android para comprimir, extrair e verificar imagens de disco: CHD, CSO, ZSO, PBP e WBFS.
 
-## Formatos
-- CHD: PS1, PS2, PSP, Dreamcast, Saturn, Sega CD, 3DO, Neo Geo CD e PC Engine CD
-- CSO e ZSO: PSP e PS2
-- PBP: PS1,para o PPSSPP ou o próprio PSP
-- WBFS: Wii
-
-## Recursos
-- Comprime, extrai e verifica
-- Modo multidisco, com lista .m3u ou PBP único
-- Arquivos ou pasta inteira
-- 4 níveis de compressão (CHD e CSO)
-- Segundo plano e cancelamento
-- Temas, Material You e 8 idiomas
-
-## Jogos Multi-Discos
-
+## Como usar (jogos multidisco)
 Consoles: PS1, Saturn, Sega CD, 3DO e PC Engine CD.
 
-1. Nomeie os discos assim: Jogo (Disc 1), Jogo (Disc 2).
+1. Nomeie os discos assim: `Jogo (Disc 1)`, `Jogo (Disc 2)`.
 2. Toque em **Multidisco**.
-3. Escolha **CHD de CD** (todos acima) ou **PBP** (somente PS1, em emuladores).
-4. Selecione todos os discos e suas faixas.
-5. Confira a ordem e use **▲** para mudar.
-6. Toque em **Iniciar** e escolha a pasta de saída.
+3. Escolha **CHD de CD** ou **PBP** (somente PS1, em emuladores).
+4. Selecione todos os discos e suas faixas, confira a ordem e toque em **Iniciar**.
 
-Em CHD, abra no emulador a lista **.m3u** criada. Em PBP, abra o arquivo único.
+## Compilar (Linux)
+`./build-chdman.sh` e depois `./build-apk.sh` (variáveis explicadas no script).
 
-## Situação
-Projeto em testes. Nem todos os consoles e formatos foram testados em emuladores, então guarde os originais,por isso caso encontre algum erro abre uma issue.
-
-## Créditos
-Criado por Yorimh, com código escrito com ajuda de IA (ChatGPT e Claude). Usa o chdman, do projeto MAME.
+## Créditos e licenças
+Criado por [Yorimh](https://github.com/Yorimh), com ajuda de IA. Motor CSO/ZSO do Disc-Compressor-Android.
+Usa chdman (MAME 0.289), zlib, LZMA SDK (domínio público), FLAC, Zstandard, utf8proc e glibc. Textos em `licencas/`.
