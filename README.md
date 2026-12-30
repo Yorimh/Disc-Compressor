@@ -1,3 +1,5 @@
+<p align="center"><img src="logo-disc.png" width="140"></p>
+
 # Disc Compressor
 
 Um aplicativo Android que compacta imagens de disco de vários consoles direto no celular.
