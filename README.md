@@ -17,7 +17,7 @@ Um aplicativo Android que compacta imagens de disco de vários consoles direto n
 - Arquivos ou pasta inteira
 - 4 níveis de compressão e escolha de núcleos do processador para acelerar compressão em massa (CHD)
 - Segundo plano e cancelamento
-- Temas, Material You e 8 idiomas
+- Temas, Material You e suporte a 8 idiomas
 
 ## Como usar
 
