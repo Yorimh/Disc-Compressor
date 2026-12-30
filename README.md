@@ -11,7 +11,7 @@ Um aplicativo Android que compacta imagens de disco de vários consoles direto n
 - WBFS: Wii
 
 ## Capturas de tela
-<img src="1.png" width="240"> <img src="2.png" width="240"> <img src="3.png" width="240">
+<img src="docs/prints/1.png" width="240"> <img src="docs/prints/2.png" width="240"> <img src="docs/prints/3.png" width="240">
 
 ## Recursos
 - Comprime, extrai e verifica
