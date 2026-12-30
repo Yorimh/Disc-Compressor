@@ -15,7 +15,7 @@ Um aplicativo Android que compacta imagens de disco de vários consoles direto n
 - Comprime, extrai e verifica
 - Modo multidisco, com lista .m3u ou PBP único
 - Arquivos ou pasta inteira
-- 4 níveis de compressão (CHD e CSO)
+- 4 níveis de compressão e escolha de núcleos do processador para acelerar compressão em massa (CHD)
 - Segundo plano e cancelamento
 - Temas, Material You e 8 idiomas
 
