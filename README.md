@@ -1,11 +1,11 @@
 # Disc Compressor
 
-App Android para comprimir imagens de disco de vários consoles direto no celular.
+Um aplicativo para Android para comprimir imagens de disco de vários consoles direto no celular.
 
 ## Formatos
 - CHD: PS1, PS2, PSP, Dreamcast, Saturn, Sega CD, 3DO, Neo Geo CD e PC Engine CD
 - CSO e ZSO: PSP e PS2
-- PBP: PS1, para emuladores
+- PBP: PS1,para o PPSSPP ou o próprio PSP
 - WBFS: Wii
 
 ## Recursos
